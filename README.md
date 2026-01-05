@@ -1,3 +1,3 @@
 # temporary_project
 a temporary repo 😎
-no one cares bruh
+just for education 🤠
